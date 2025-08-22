@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos
+venv/
+.venv/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# SO / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Subidas/artefactos
+uploads/
